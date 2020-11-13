@@ -40,3 +40,7 @@ DDDplus中，Step是可以被编排的步骤，在不同场景下需要的步骤
    - 而EDA下事件的分发机制会很复杂，可能破坏它带来的收益
 - Step，结合业务身份，很容易实现不同场景下的编排
 - Step支持动态编排
+
+### References
+
+- [理想的应用框架](https://www.cnblogs.com/sskyy/p/4592353.html)
